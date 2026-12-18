@@ -1,0 +1,14 @@
+class Demo {
+    public static void main(String[] args) {
+
+        int a = Integer.parseInt("100");
+
+        Integer b = Integer.valueOf("200");
+
+        int c = b.intValue();
+
+        System.out.println(a);
+        System.out.println(b);
+        System.out.println(c);
+    }
+}
