@@ -1,0 +1,9 @@
+class Student {
+    private int id = 10;
+    public String name = "Ram";
+
+    void display() {
+        System.out.println(id);
+        System.out.println(name);
+    }
+}
