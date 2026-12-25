@@ -1,0 +1,7 @@
+class Student {
+    int id;
+
+    Student(int a) {
+        id = a;
+    }
+}
